@@ -1,6 +1,6 @@
 # Web Fundamentals
 
-Work through HTML, CSS, Tailwind, then JavaScript. HTML, CSS, and Tailwind each have 10 lessons, with activities after lessons 5 and 10. JavaScript has 11 lessons, with activities after lessons 6 and 11. CSS also has an optional group activity. Open any lesson `index.html` or activity `task/index.html` directly in a browser, except Coin Maze, which needs a local web server to load its level JSON files. Tailwind examples need an internet connection for the CDN.
+Work through HTML, CSS, Tailwind, then JavaScript. HTML, CSS, and Tailwind each have 10 lessons, with activities after lessons 5 and 10. JavaScript has 5 lessons and two follow-up activities. CSS also has an optional group activity. Open any lesson `index.html` or activity `task/index.html` directly in a browser, except Coin Maze, which needs a local web server to load its level JSON files. Tailwind examples need an internet connection for the CDN.
 
 For each lesson: read its README, open `index.html`, change one thing, and refresh. Complete the activities at the points noted above. Give students the `task` folder; use the `solution` folder to explain one completed implementation. The Tesla project is a reference.
 
@@ -94,12 +94,6 @@ Open this folder in VS Code and install the recommended Prettier extension to fo
 03. [Variables And Simple Math](js/lessons/03-calculator/README.md)
 04. [Sorting Visualizer](js/lessons/04-sorting-visualizer/README.md)
 05. [Coin Maze](js/lessons/05-coin-maze/README.md)
-06. [Functions](js/lessons/06-functions/README.md)
-07. [Scope And Closures](js/lessons/07-scope-and-closures/README.md)
-08. [Dom Selection And Updates](js/lessons/08-dom-selection-and-updates/README.md)
-09. [Events And Interactive Tabs](js/lessons/09-events-and-interactive-tabs/README.md)
-10. [Es6 And Functional Array Methods](js/lessons/10-es6-and-functional-array-methods/README.md)
-11. [Local Storage](js/lessons/11-local-storage/README.md)
 
 #### Activities
 

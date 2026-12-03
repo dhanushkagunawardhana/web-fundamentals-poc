@@ -1,6 +1,6 @@
 # Activity 01: Build a model data summary
 
-**Use lessons 01–05.** Use values, variables, conditions, arrays, objects, functions, and scope to display a model summary.
+**Follow-up after lesson 05.** Practice values, variables, conditions, arrays, objects, functions, and scope to display a model summary.
 
 Both pages keep JavaScript in an inline `<script type="module">` in `<head>`. The browser runs it after parsing the HTML, so it can find `#output`.
 
