@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>03-calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module">
+      const form = document.querySelector("#calculator");
+      const output = document.querySelector("#output");
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const firstNumber = Number(
+          document.querySelector("#first-number").value,
+        );
+        const secondNumber = Number(
+          document.querySelector("#second-number").value,
+        );
+        const operation = document.querySelector("#operation").value;
+        let result;
+
+        if (operation === "+") {
+          result = firstNumber + secondNumber;
+        } else if (operation === "-") {
+          result = firstNumber - secondNumber;
+        } else if (operation === "×") {
+          result = firstNumber * secondNumber;
+        } else if (secondNumber === 0) {
+          output.textContent = "Cannot divide by zero.";
+          return;
+        } else {
+          result = firstNumber / secondNumber;
+        }
+
+        output.textContent = `Answer = ${result}`;
+      });
+    </script>
+  </head>
+  <body class="bg-gray-100 p-6">
+    <main class="mx-auto max-w-sm rounded bg-white p-6 shadow">
+      <h1 class="mb-4 text-2xl font-bold">Simple calculator</h1>
+      <form id="calculator" class="grid gap-2">
+        <label for="first-number">First number</label>
+        <input
+          class="border p-2"
+          id="first-number"
+          type="number"
+          value="5"
+          required
+        />
+
+        <label for="operation">Operation</label>
+        <select class="border p-2" id="operation">
+          <option value="+">Add (+)</option>
+          <option value="-">Subtract (-)</option>
+          <option value="×">Multiply (×)</option>
+          <option value="÷">Divide (÷)</option>
+        </select>
+
+        <label for="second-number">Second number</label>
+        <input
+          class="border p-2"
+          id="second-number"
+          type="number"
+          value="3"
+          required
+        />
+
+        <button class="bg-blue-600 p-2 text-white" type="submit">
+          Calculate
+        </button>
+      </form>
+      <p id="output" class="mt-4" aria-live="polite"></p>
+    </main>
+  </body>
+</html>
