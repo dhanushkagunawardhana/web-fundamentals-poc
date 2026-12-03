@@ -1,8 +1,8 @@
 # Web Fundamentals
 
-Work through HTML, CSS, Tailwind, then JavaScript. Each subject has 10 lessons and two activities: one after lesson 5 and one after lesson 10. CSS also has an optional group activity. Open any lesson `index.html` or activity `task/index.html` directly in a browser. Tailwind examples need an internet connection for the CDN.
+Work through HTML, CSS, Tailwind, then JavaScript. HTML, CSS, and Tailwind each have 10 lessons, with activities after lessons 5 and 10. JavaScript has 11 lessons, with activities after lessons 6 and 11. CSS also has an optional group activity. Open any lesson `index.html` or activity `task/index.html` directly in a browser. Tailwind examples need an internet connection for the CDN.
 
-For each lesson: read its README, open `index.html`, change one thing, and refresh. Then complete the activity after lesson 5 or 10. Give students the `task` folder; use the `solution` folder to explain one completed implementation. The Tesla project is a reference.
+For each lesson: read its README, open `index.html`, change one thing, and refresh. Complete the activities at the points noted above. Give students the `task` folder; use the `solution` folder to explain one completed implementation. The Tesla project is a reference.
 
 Keep a syntax guide open while working: [HTML](cheatsheet/html/index.html), [CSS](cheatsheet/css/index.html), [Tailwind CSS](cheatsheet/tailwindcss/index.html), or [JavaScript](cheatsheet/js/index.html). All four guides share one stylesheet and work as static pages.
 
@@ -89,16 +89,17 @@ Open this folder in VS Code and install the recommended Prettier extension to fo
 
 #### Lessons
 
-01. [Values And Data Types](js/lessons/01-values-and-data-types/README.md)
-02. [Variables And Operators](js/lessons/02-variables-and-operators/README.md)
-03. [Conditions](js/lessons/03-conditions/README.md)
-04. [Arrays And Objects](js/lessons/04-arrays-and-objects/README.md)
-05. [Functions](js/lessons/05-functions/README.md)
-06. [Scope And Closures](js/lessons/06-scope-and-closures/README.md)
-07. [Dom Selection And Updates](js/lessons/07-dom-selection-and-updates/README.md)
-08. [Events And Interactive Tabs](js/lessons/08-events-and-interactive-tabs/README.md)
-09. [Es6 And Functional Array Methods](js/lessons/09-es6-and-functional-array-methods/README.md)
-10. [Local Storage](js/lessons/10-local-storage/README.md)
+01. [Hello JavaScript](js/lessons/01-hello-javascript/README.md)
+02. [Name And Age Form](js/lessons/02-name-and-age-form/README.md)
+03. [Variables And Operators](js/lessons/03-variables-and-operators/README.md)
+04. [Conditions](js/lessons/04-conditions/README.md)
+05. [Arrays And Objects](js/lessons/05-arrays-and-objects/README.md)
+06. [Functions](js/lessons/06-functions/README.md)
+07. [Scope And Closures](js/lessons/07-scope-and-closures/README.md)
+08. [Dom Selection And Updates](js/lessons/08-dom-selection-and-updates/README.md)
+09. [Events And Interactive Tabs](js/lessons/09-events-and-interactive-tabs/README.md)
+10. [Es6 And Functional Array Methods](js/lessons/10-es6-and-functional-array-methods/README.md)
+11. [Local Storage](js/lessons/11-local-storage/README.md)
 
 #### Activities
 

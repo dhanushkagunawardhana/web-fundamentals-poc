@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>02-name-and-age-form</title>
+    <script type="module">
+      const form = document.querySelector("#introduction-form");
+      const output = document.querySelector("#output");
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const name = document.querySelector("#name").value.trim();
+        const age = Number(document.querySelector("#age").value);
+        output.textContent = `My name is ${name} and im ${age} years old.`;
+      });
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>Introduce yourself</h1>
+      <form id="introduction-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="age">Age</label>
+        <input id="age" name="age" type="number" min="0" step="1" required />
+
+        <button type="submit">Submit</button>
+      </form>
+      <p id="output" aria-live="polite"></p>
+    </main>
+  </body>
+</html>

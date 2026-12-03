@@ -1,4 +1,4 @@
-# Lesson 03: Conditions
+# Lesson 04: Conditions
 
 **Learn:** An if statement chooses behavior from a condition.
 
@@ -6,6 +6,6 @@ The inline `<script type="module">` is in `<head>`. The browser runs it after pa
 
 1. Open [the example](index.html) in a browser.
 2. Find the code that demonstrates this idea; change one value and refresh.
-3. After lesson 05, complete activity [01 Build a model data summary](../../activities/01-model-data-summary/README.md).
+3. After lesson 06, complete activity [01 Build a model data summary](../../activities/01-model-data-summary/README.md).
 
 **Tesla connection:** Use this idea in the [final project](../../../index.html#final-project), which combines page structure, styles, Tailwind classes, and JavaScript controls.

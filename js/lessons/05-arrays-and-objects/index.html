@@ -3,13 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>01-values-and-data-types</title>
+    <title>05-arrays-and-objects</title>
     <script type="module">
       const output = document.querySelector("#output");
-      const model = "Model 3";
-      const range = 321;
-      const available = true;
-      output.textContent = `${model}: ${range} miles; available: ${available}`;
+      const slides = [{ title: "Model 3" }, { title: "Performance" }];
+      output.textContent = slides[1].title;
     </script>
   </head>
   <body>
