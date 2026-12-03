@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>04-sorting-visualizer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module">
+      const numbers = [];
+      const form = document.querySelector("#number-form");
+      const input = document.querySelector("#number");
+      const arrayOutput = document.querySelector("#array-output");
+      const chart = document.querySelector("#chart");
+
+      function render() {
+        arrayOutput.textContent = `[${numbers.join(", ")}]`;
+        chart.replaceChildren();
+
+        for (const number of numbers) {
+          const column = document.createElement("div");
+          column.className = "flex min-w-10 flex-col items-center";
+
+          const bar = document.createElement("div");
+          bar.className = "w-8 bg-blue-500";
+          bar.style.height = `${(number / 100) * 140}px`;
+
+          const label = document.createElement("span");
+          label.textContent = number;
+
+          column.append(bar, label);
+          chart.append(column);
+        }
+      }
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        numbers.push(Number(input.value));
+        input.value = "";
+        input.focus();
+        render();
+      });
+
+      document.querySelector("#sort").addEventListener("click", () => {
+        numbers.sort((a, b) => a - b);
+        render();
+      });
+
+      render();
+    </script>
+  </head>
+  <body class="bg-gray-100 p-6">
+    <main class="mx-auto max-w-2xl rounded bg-white p-6 shadow">
+      <h1 class="text-2xl font-bold">Sort the numbers</h1>
+      <form id="number-form" class="mt-4 flex gap-2">
+        <label class="sr-only" for="number">Number from 0 to 100</label>
+        <input
+          class="min-w-0 flex-1 border p-2"
+          id="number"
+          name="number"
+          type="number"
+          min="0"
+          max="100"
+          step="any"
+          placeholder="Number (0–100)"
+          required
+        />
+        <button class="bg-blue-600 px-4 text-white" type="submit">Add</button>
+        <button class="bg-gray-700 px-4 text-white" id="sort" type="button">
+          Sort
+        </button>
+      </form>
+
+      <p class="mt-6">
+        Values: <span id="array-output"></span>
+      </p>
+
+      <h2 class="mt-6">Bar chart</h2>
+      <div
+        id="chart"
+        class="mt-2 flex h-48 items-end gap-3 overflow-x-auto border-b bg-gray-100 px-3"
+      ></div>
+    </main>
+  </body>
+</html>

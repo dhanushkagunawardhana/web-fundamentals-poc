@@ -92,7 +92,7 @@ Open this folder in VS Code and install the recommended Prettier extension to fo
 01. [Hello JavaScript](js/lessons/01-hello-js/README.md)
 02. [Name And Age Form](js/lessons/02-form/README.md)
 03. [Variables And Simple Math](js/lessons/03-calculator/README.md)
-04. [Conditions](js/lessons/04-conditions/README.md)
+04. [Sorting Visualizer](js/lessons/04-sorting-visualizer/README.md)
 05. [Arrays And Objects](js/lessons/05-arrays-and-objects/README.md)
 06. [Functions](js/lessons/06-functions/README.md)
 07. [Scope And Closures](js/lessons/07-scope-and-closures/README.md)
