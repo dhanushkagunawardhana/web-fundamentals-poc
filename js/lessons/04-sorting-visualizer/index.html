@@ -5,48 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>04-sorting-visualizer</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <script type="module">
-      const numbers = [];
-      const form = document.querySelector("#number-form");
-      const input = document.querySelector("#number");
-      const arrayOutput = document.querySelector("#array-output");
-      const chart = document.querySelector("#chart");
-
-      function render() {
-        arrayOutput.textContent = `[${numbers.join(", ")}]`;
-        chart.replaceChildren();
-
-        for (const number of numbers) {
-          const column = document.createElement("div");
-          column.className = "flex min-w-10 flex-col items-center";
-
-          const bar = document.createElement("div");
-          bar.className = "w-8 bg-blue-500";
-          bar.style.height = `${(number / 100) * 140}px`;
-
-          const label = document.createElement("span");
-          label.textContent = number;
-
-          column.append(bar, label);
-          chart.append(column);
-        }
-      }
-
-      form.addEventListener("submit", (event) => {
-        event.preventDefault();
-        numbers.push(Number(input.value));
-        input.value = "";
-        input.focus();
-        render();
-      });
-
-      document.querySelector("#sort").addEventListener("click", () => {
-        numbers.sort((a, b) => a - b);
-        render();
-      });
-
-      render();
-    </script>
+    <script defer src="main.js"></script>
   </head>
   <body class="bg-gray-100 p-6">
     <main class="mx-auto max-w-2xl rounded bg-white p-6 shadow">
@@ -70,9 +29,7 @@
         </button>
       </form>
 
-      <p class="mt-6">
-        Values: <span id="array-output"></span>
-      </p>
+      <p class="mt-6">Values: <span id="array-output"></span></p>
 
       <h2 class="mt-6">Bar chart</h2>
       <div
