@@ -6,6 +6,6 @@ The inline `<script type="module">` is in `<head>`. The browser runs it after pa
 
 1. Open [the example](index.html) in a browser.
 2. Change `"Hello, JavaScript!"` to your own greeting, save the file, and refresh the page.
-3. After lesson 05, complete activity [01 Build a model data summary](../../activities/01-model-data-summary/README.md).
+3. After lesson 05, complete activity [01 Build a contact us page](../../activities/01-contact-us-page/README.md).
 
 **Tesla connection:** Use this idea in the [final project](../../../index.html#final-project), which combines page structure, styles, Tailwind classes, and JavaScript controls.
