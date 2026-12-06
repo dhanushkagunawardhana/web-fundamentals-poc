@@ -1,6 +1,6 @@
 # Web Fundamentals
 
-Work through HTML, CSS, Tailwind, then JavaScript. HTML, CSS, and Tailwind each have 10 lessons, with activities after lessons 5 and 10. JavaScript has 5 lessons and two follow-up activities. CSS also has an optional group activity. Open any lesson `index.html` or activity `task/index.html` directly in a browser, except Coin Maze, which needs a local web server to load its level JSON files. Tailwind examples need an internet connection for the CDN.
+Work through HTML, CSS, Tailwind, then JavaScript. HTML, CSS, and Tailwind each have 10 lessons, with activities after lessons 5 and 10. JavaScript has 5 lessons and two follow-up activities. CSS also has an optional group activity. Open any lesson `index.html` or activity `task/index.html` directly in a browser, except the Coin Maze lesson and upgrade activity, which need a local web server to load its level JSON files. Tailwind examples need an internet connection for the CDN.
 
 For each lesson: read its README, open `index.html`, change one thing, and refresh. Complete the activities at the points noted above. Give students the `task` folder; use the `solution` folder to explain one completed implementation. The Tesla project is a reference.
 
@@ -97,8 +97,8 @@ Open this folder in VS Code and install the recommended Prettier extension to fo
 
 #### Activities
 
-01. [Build a model data summary](js/activities/01-model-data-summary/README.md)
-02. [Build an interactive model picker](js/activities/02-interactive-model-picker/README.md)
+01. [Build a contact us page](js/activities/01-contact-us-page/README.md)
+02. [Upgrade Coin Maze: frozen level and bombs](js/activities/02-coin-maze-upgrade/README.md)
 
 ## Final Project
 

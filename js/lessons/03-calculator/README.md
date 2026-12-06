@@ -7,6 +7,6 @@ The inline `<script type="module">` is in `<head>`. The browser runs it after pa
 1. Open [the example](index.html) in a browser.
 2. Enter two numbers, choose an operation, and select **Calculate**. Try `5 + 3` to see `5 + 3 = 8`.
 3. Try subtraction, multiplication, and division. What happens when you divide by zero?
-4. After lesson 05, complete activity [01 Build a model data summary](../../activities/01-model-data-summary/README.md).
+4. After lesson 05, complete activity [01 Build a contact us page](../../activities/01-contact-us-page/README.md).
 
 **Tesla connection:** Use this idea in the [final project](../../../index.html#final-project), which combines page structure, styles, Tailwind classes, and JavaScript controls.
