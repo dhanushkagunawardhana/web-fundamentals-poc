@@ -9,7 +9,14 @@
   </head>
   <body class="bg-slate-900 p-6 text-white">
     <main class="mx-auto max-w-xl">
-      <h1 class="text-3xl font-bold">Coin Maze Upgrade</h1>
+      <div class="flex items-center justify-between gap-4">
+        <h1 id="level-name" class="text-3xl font-bold"></h1>
+        <!-- TODO: Add a level_3 option after creating levels/level_3.json. -->
+        <select id="level-select" class="bg-slate-800 p-2">
+          <option value="level_1">Level 1</option>
+          <option value="level_2">Level 2</option>
+        </select>
+      </div>
       <p class="my-3">
         Use W A S D to move. Collect all coins, then reach the green exit.
       </p>
@@ -17,13 +24,6 @@
         Student task: follow the TODOs in main.js to add a frozen third level
         and bombs. The new artwork is already in assets/.
       </p>
-      <!-- TODO: Add a level_3 option after creating levels/level_3.json. -->
-      <label for="level-select">Level:</label>
-      <select id="level-select" class="mb-4 bg-slate-800 p-2">
-        <option value="level_1">Level 1</option>
-        <option value="level_2">Level 2</option>
-      </select>
-      <h2 id="level-name" class="mb-2 font-bold"></h2>
       <div
         id="board"
         class="grid grid-cols-10 overflow-hidden rounded border-4 border-slate-700"
