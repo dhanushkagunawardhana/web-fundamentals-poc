@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Activity 03: Upgrade the calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="main.js"></script>
+  </head>
+  <body class="bg-grey-100 p-6">
+    <main>
+      <h1 class="mb-2 text-2xl font-bold">
+        Activity 03: Upgrade the calculator
+      </h1>
+      <p class="mb-4">
+        Add a second operation and a third number. Calculate left to right,
+        using the first result in the second operation. See the activity README
+        for instructions and examples.
+      </p>
+      <form id="calc" class="grid gap-2">
+        <label for="num1">First number</label>
+        <input id="num1" type="number" class="border-2 p-2" />
+
+        <label for="op">Operation</label>
+        <select id="op" class="border-2 p-2">
+          <option value="+">Add (+)</option>
+          <option value="-">Substract (-)</option>
+          <option value="*">Multiply (*)</option>
+          <option value="/">Devide (/)</option>
+        </select>
+
+        <label for="num2">Second number</label>
+        <input id="num2" type="number" class="border-2 p-2" />
+
+        <!-- TODO: Add the second operation (op2) and third number (num3). -->
+        <!-- TODO: Require all three numbers and allow decimals with step="any". -->
+
+        <button type="submit" class="bg-blue-600 p-2 text-white mt-3">
+          Calculate
+        </button>
+      </form>
+      <p id="out" class="mt-4 font-semibold text-lg"></p>
+    </main>
+  </body>
+</html>
